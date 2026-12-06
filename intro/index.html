@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account | Password Backup</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main class="auth-page">
+        <header class="page-heading">
+            <p class="eyebrow">PASSWORD BACKUP</p>
+            <h1>Welcome</h1>
+            <p>Log in to your account or create one to get started.</p>
+        </header>
+
+        <div class="auth-layout">
+            <section id="box2" class="auth-card" aria-labelledby="login-heading">
+                <h2 id="login-heading">Log in</h2>
+                <p class="card-copy">Welcome back. Enter your account details.</p>
+
+                <div class="field">
+                    <label for="user2">Username</label>
+                    <input id="user2" type="text" autocomplete="off">
+                </div>
+                <div class="field">
+                    <label for="pass2">Password</label>
+                    <div class="password-field">
+                        <input id="pass2" type="password" autocomplete="off">
+                        <img id="image1" class="fcase" src="../images/unseen.png" alt="Show password">
+                    </div>
+                </div>
+                <a id="backup1" class="forgot-link" href="/method2/trim1.html">Forgot password?</a>
+                <button id="log" class="primary-button" type="button">Log in</button>
+               
+            </section>
+
+            <section id="form2" class="auth-card register-card" aria-labelledby="register-heading">
+                <h2 id="register-heading">Create account</h2>
+                <p class="card-copy">Register to set up your password backup.</p>
+
+                <div class="field">
+                    <label for="user1">Choose a username</label>
+                    <input id="user1" type="text" autocomplete="off">
+                    <small>Username must be 6–10 characters.</small>
+                </div>
+                <div class="field">
+                    <label for="pass1">Create a password</label>
+                    <div class="password-field">
+                        <input id="pass1" type="password" autocomplete="off">
+                        <img id="image2" class="fcase" src="../images/unseen.png" alt="Show password">
+                    </div>
+                    <small>Password must be 6–12 characters.</small>
+                </div>
+                <button id="reg" class="primary-button" type="button">Register</button>
+              
+            </section>
+        </div>
+
+        <p id="finish" class="status-message" role="status" aria-live="polite"></p>
+    </main>
+    <script src="./index.js"></script>
+</body>
+</html>
